@@ -4,7 +4,6 @@
 - [신재생에너지 발전 통계 대시보드](https://hsc-class02.github.io/YSJ_renewable_energy_stat/)
 - 대시보드 파일: [index.html](./index.html)
 
-GitHub Pages가 아직 활성화되지 않았다면 **Settings → Pages → Build and deployment → Deploy from a branch → main → /(root) → Save** 순서로 설정한다.
 
 ## 1. 탐구 주제
 신재생에너지 발전 비중 증가가 국내 전력 생산 구조에 어떤 변화를 가져왔는지 10년간의 통계를 통해 살펴본다.
